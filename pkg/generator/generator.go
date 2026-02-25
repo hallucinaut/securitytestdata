@@ -7,7 +7,6 @@ import (
 	"math/big"
 	"regexp"
 	"strings"
-	"time"
 )
 
 // TestDataType represents a type of security test data.
@@ -72,7 +71,7 @@ func (d *TestDataProvider) Initialize() {
 	d.initCommandInjection()
 	d.initPathTraversal()
 	d.initSSRF()
-	d.initRCE()
+	// d.initRCE() // DISABLED: method not implemented
 	d.initialized = true
 }
 

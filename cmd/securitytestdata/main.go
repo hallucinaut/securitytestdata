@@ -66,7 +66,7 @@ Examples:
   securitytestdata generate sql_injection
   securitytestdata list
   securitytestdata run
-`, "securitytestdata")
+`,)
 }
 
 func generatePayload(payloadType string) {
